@@ -26,7 +26,7 @@ https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/huibq/l
 ## Fish
 https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/fish/latest.js
 ## 洛雪LX
-https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/lx/latest.js
+链接失效了，需要下载音源文件导入。
 ## 长青
 https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/changqing/latest.js
 ## 幻音
@@ -34,8 +34,10 @@ https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/huanyin
 ## 星海
 https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/xinghai/latest.js
 
-##在应用的音源导入的地方选择在线导入，输入该网址即可
 至26/11/06测试可用
+### 在应用的音源导入的地方选择在线导入，输入该网址即可
+
+### 注：反代/盗刷音源会被警告（可能强制关机，正常使用不受影响）
 
 ### 其他加速站点
 
